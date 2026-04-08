@@ -1,4 +1,4 @@
-const appAutor = import.meta.env.VITE_APP_AUTOR;
+const appAutor = import.meta.env.VITE_AUTOR;
 
 export const API_BASE_URL =
   "https://backlenguajes-production.up.railway.app/api";
