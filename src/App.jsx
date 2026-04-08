@@ -9,16 +9,6 @@ import ProveedoresPage from "./pages/ProveedoresPage";
 function App() {
   return (
     <div style={{ padding: "1rem" }}>
-      <p
-        style={{
-          margin: "0 0 1rem 0",
-          fontSize: "1.1rem",
-          fontWeight: "bold",
-          color: "#1f2937",
-        }}
-      >
-        app: Ashly Delgado
-      </p>
       <Menu />
 
       <Routes>
