@@ -3,6 +3,7 @@ import { createCliente, updateCliente } from '../api/clientes';
 
 const clienteInicial = {
   nombre: '',
+  empresa: '',
   correo: '',
   telefono: '',
 };
@@ -16,6 +17,7 @@ function ClienteForm({ clienteSeleccionado, onSuccess, onCancel }) {
     if (clienteSeleccionado) {
       setForm({
         nombre: clienteSeleccionado.nombre ?? '',
+        empresa: clienteSeleccionado.empresa ?? '',
         correo: clienteSeleccionado.correo ?? '',
         telefono: clienteSeleccionado.telefono ?? '',
       });
@@ -70,6 +72,18 @@ function ClienteForm({ clienteSeleccionado, onSuccess, onCancel }) {
 
         <div>
           <label>
+            Empresa:
+            <input
+              name="empresa"
+              value={form.empresa}
+              onChange={handleChange}
+              required
+            />
+          </label>
+        </div>
+
+        <div>
+          <label>
             Correo:
             <input
               type="email"
@@ -83,7 +97,7 @@ function ClienteForm({ clienteSeleccionado, onSuccess, onCancel }) {
 
         <div>
           <label>
-            Teléfono:
+            Telefono:
             <input
               name="telefono"
               value={form.telefono}
@@ -103,7 +117,7 @@ function ClienteForm({ clienteSeleccionado, onSuccess, onCancel }) {
 
         {clienteSeleccionado && (
           <button type="button" onClick={onCancel}>
-            Cancelar edición
+            Cancelar edicion
           </button>
         )}
       </form>

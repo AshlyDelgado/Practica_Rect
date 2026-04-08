@@ -24,7 +24,7 @@ function ClientesList({ onEdit }) {
   }, []);
 
   async function handleDelete(id) {
-    if (!confirm('¿Seguro que deseas eliminar este cliente?')) return;
+    if (!confirm('Seguro que deseas eliminar este cliente?')) return;
 
     try {
       await deleteCliente(id);
@@ -48,8 +48,9 @@ function ClientesList({ onEdit }) {
             <tr>
               <th>Id</th>
               <th>Nombre</th>
+              <th>Empresa</th>
               <th>Correo</th>
-              <th>Teléfono</th>
+              <th>Telefono</th>
               <th>Acciones</th>
             </tr>
           </thead>
@@ -58,6 +59,7 @@ function ClientesList({ onEdit }) {
               <tr key={cliente.id}>
                 <td>{cliente.id}</td>
                 <td>{cliente.nombre}</td>
+                <td>{cliente.empresa}</td>
                 <td>{cliente.correo}</td>
                 <td>{cliente.telefono}</td>
                 <td>
